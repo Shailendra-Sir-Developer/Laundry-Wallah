@@ -12,4 +12,4 @@ It includes:
 - Footer with contact info
 
 ## Deployment
-Deployed on Netlify: [Live Link] (#)
+Deployed on Netlify: [Live Link] (https://laundry-wallah-html-project.netlify.app/)
